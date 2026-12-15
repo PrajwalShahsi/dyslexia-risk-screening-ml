@@ -1,0 +1,41 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw Datasets & Archives (never commit large/raw data)
+data/raw/
+*.zip
+*.rar
+*.tar.gz
+*.7z
+
+# Heavy Model Weights (>50MB) & Auxiliary Candidate Models
+*.pth
+*.pt
+*.h5
+*.onnx
+*.gguf
+models/logistic_regression_baseline.joblib
+models/random_forest.joblib
+models/lightgbm_tuned.joblib
+
+# Secrets & Environment Files
+.env
+.env.*
+*.pem
+*.key
+
+# Local-only Interview Prep
+INTERVIEW_CHEATSHEET.md
+
+# OS / Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.dist/
