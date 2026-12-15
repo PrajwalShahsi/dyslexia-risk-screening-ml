@@ -1,0 +1,113 @@
+{
+  "best_model": "lightgbm_tuned",
+  "best_model_label": "LightGBM (Tuned)",
+  "test_metrics": {
+    "threshold": 0.595,
+    "accuracy": 0.9008,
+    "balanced_accuracy": 0.6946,
+    "macro_f1": 0.7139,
+    "dyslexia_f1": 0.4828,
+    "dyslexia_precision": 0.5469,
+    "dyslexia_recall": 0.4321,
+    "roc_auc": 0.8523,
+    "pr_auc": 0.4801
+  },
+  "confusion_matrix": {
+    "tn": 646,
+    "fp": 29,
+    "fn": 46,
+    "tp": 35
+  },
+  "model_comparison": {
+    "logistic_regression_baseline": {
+      "val_threshold": 0.69,
+      "val": {
+        "threshold": 0.69,
+        "accuracy": 0.8651,
+        "balanced_accuracy": 0.7506,
+        "macro_f1": 0.7061,
+        "dyslexia_f1": 0.49,
+        "dyslexia_precision": 0.4118,
+        "dyslexia_recall": 0.6049,
+        "roc_auc": 0.836,
+        "pr_auc": 0.4031
+      },
+      "test": {
+        "threshold": 0.69,
+        "accuracy": 0.8386,
+        "balanced_accuracy": 0.7521,
+        "macro_f1": 0.6827,
+        "dyslexia_f1": 0.4602,
+        "dyslexia_precision": 0.3586,
+        "dyslexia_recall": 0.642,
+        "roc_auc": 0.828,
+        "pr_auc": 0.4194
+      }
+    },
+    "random_forest": {
+      "val_threshold": 0.305,
+      "val": {
+        "threshold": 0.305,
+        "accuracy": 0.8717,
+        "balanced_accuracy": 0.7543,
+        "macro_f1": 0.7145,
+        "dyslexia_f1": 0.5026,
+        "dyslexia_precision": 0.4298,
+        "dyslexia_recall": 0.6049,
+        "roc_auc": 0.8251,
+        "pr_auc": 0.4741
+      },
+      "test": {
+        "threshold": 0.305,
+        "accuracy": 0.8505,
+        "balanced_accuracy": 0.7316,
+        "macro_f1": 0.6838,
+        "dyslexia_f1": 0.4541,
+        "dyslexia_precision": 0.373,
+        "dyslexia_recall": 0.5802,
+        "roc_auc": 0.8127,
+        "pr_auc": 0.4087
+      }
+    },
+    "lightgbm_tuned": {
+      "val_threshold": 0.595,
+      "val": {
+        "threshold": 0.595,
+        "accuracy": 0.9127,
+        "balanced_accuracy": 0.7121,
+        "macro_f1": 0.7402,
+        "dyslexia_f1": 0.5286,
+        "dyslexia_precision": 0.6271,
+        "dyslexia_recall": 0.4568,
+        "roc_auc": 0.8597,
+        "pr_auc": 0.5114
+      },
+      "test": {
+        "threshold": 0.595,
+        "accuracy": 0.9008,
+        "balanced_accuracy": 0.6946,
+        "macro_f1": 0.7139,
+        "dyslexia_f1": 0.4828,
+        "dyslexia_precision": 0.5469,
+        "dyslexia_recall": 0.4321,
+        "roc_auc": 0.8523,
+        "pr_auc": 0.4801
+      }
+    }
+  },
+  "cleaning_report": {
+    "desktop_rows": 3644,
+    "tablet_rows": 1395,
+    "combined_raw_rows": 5039,
+    "corrupted_accuracy_cells_fixed": 2521,
+    "duplicates_removed": 0,
+    "final_rows": 5039,
+    "num_features": 186,
+    "positive_count": 540,
+    "negative_count": 4499,
+    "positive_rate": 0.1072,
+    "train_rows": 3527,
+    "val_rows": 756,
+    "test_rows": 756
+  }
+}
